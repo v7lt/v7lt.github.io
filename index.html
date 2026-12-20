@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velt — Translator & Community Manager</title>
+<meta name="description" content="Velt's portfolio: Portuguese game and website translator with 9 years of experience in community moderation and management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f7fa; --surface:#ffffff; --ink:#14181f; --muted:#5d6675; --line:#dfe4ec; --accent:#3d5afe; --accent-soft:#e8ecff;
+  --head:'Bricolage Grotesque',system-ui,sans-serif; --body:'Instrument Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1218; --surface:#161b24; --ink:#eef1f6; --muted:#98a2b3; --line:#262d3a; --accent:#8499ff; --accent-soft:#1d2540;}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font:700 18px var(--head)}
+nav div{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--ink)}
+header.hero{padding:120px 0 90px}
+.hero h1{font:700 clamp(56px,13vw,120px)/.95 var(--head);letter-spacing:-.04em}
+.hero p.lead{margin-top:28px;max-width:520px;font-size:20px;color:var(--muted)}
+.hero .meta{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px}
+.pill{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 16px;font-size:15px}
+.hero>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero>*:nth-child(2){animation-delay:.1s}.hero>*:nth-child(3){animation-delay:.2s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+section{padding:70px 0;border-top:1px solid var(--line)}
+h2{font:700 30px/1.2 var(--head);letter-spacing:-.02em;margin-bottom:12px}
+.sub{color:var(--muted);max-width:560px;margin-bottom:36px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.services div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.services h3{font:500 19px var(--head);margin-bottom:6px}
+.services p{font-size:15px;color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{font:500 15px var(--body);color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;padding:7px 16px;cursor:pointer;transition:all .2s}
+.tabs button:hover{color:var(--ink);border-color:var(--muted)}
+.tabs button[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.tabs span{opacity:.6;margin-left:4px}
+#list{list-style:none;padding:0;border-top:1px solid var(--line)}
+#list li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:16px 4px;border-bottom:1px solid var(--line);animation:fade .35s ease both}
+#list li:hover .n{color:var(--accent)}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+.n{font-weight:500;transition:color .2s}
+.r{color:var(--muted);text-align:right;font-size:15px}
+.d{grid-column:1/-1;font-size:14px;color:var(--muted)}
+.cat{font-size:13px;color:var(--accent)}
+@media(max-width:560px){#list li{grid-template-columns:1fr}.r{text-align:left}}
+.contact a.btn{display:inline-block;margin-top:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;padding:12px 26px;border-radius:999px;transition:transform .2s,opacity .2s}
+.contact a.btn:hover{transform:translateY(-2px);opacity:.88}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.contact .btn{cursor:pointer}
+.contact .btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line);margin-top:8px;display:inline-block;padding:12px 26px;border-radius:999px;font-weight:500;transition:transform .2s,border-color .2s}
+.contact .btn.ghost:hover{transform:translateY(-2px);border-color:var(--accent)}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Velt</b><div><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+
+<main class="wrap">
+<header class="hero">
+  <h1>Velt</h1>
+  <p class="lead">Portuguese game and website translator. I also help communities with moderation, management and guidance.</p>
+  <div class="meta"><span class="pill">Portuguese</span><span class="pill">21 years old</span><span class="pill">9 years of experience</span></div>
+</header>
+
+<section id="services">
+  <h2>What I do</h2>
+  <p class="sub">Currently working as a translator in 2026. Other services are available occasionally.</p>
+  <div class="services">
+    <div><h3>Translation</h3><p>Games and websites localized into natural Portuguese.</p></div>
+    <div><h3>Moderation &amp; management</h3><p>Staff teams, servers and communities, run day to day.</p></div>
+    <div><h3>Guidance</h3><p>Advice on building staff structure and healthy communities.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="sub">Communities I have worked with across Roblox, Minecraft, Discord and the web. Every role listed is a former position.</p>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter by platform"></div>
+  <ul id="list"></ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Get in touch</h2>
+  <p class="sub">Need a translator or someone to help run your community? Send me a message.</p>
+  <div class="links">
+    <a class="btn" href="https://instagram.com/fuckindreamer" target="_blank" rel="noopener">Instagram: @fuckindreamer</a>
+    <span class="btn ghost" id="discord" role="button" tabindex="0" title="Click to copy">Discord: @v7lt</span>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="y"></span> Velt</div></footer>
+
+<script>
+const data = {
+  Roblox: [
+    ["Moffty Studios","Administrator"],["G RBLX Games","Game Moderator"],["GX Studios","Tester"],
+    ["Viper Studios","Community Manager"],["Moonlight Café","Vice President"],["Splashy Studio","Moderator"],["Midpoint Studio","Administrator"]
+  ],
+  Minecraft: [
+    ["Salwyrr Client","Helper"],["Rede Abstract","Moderator"],
+    ["RedeStory","Trial Moderator and Screensharer","Still one of the big Brazilian servers."],
+    ["Hypixel Housing","Moderator and Head Staff (Staff Manager)","Night PVP and Mineman's Club."],
+    ["TavernMC","Helper"],["LabyMod","Translator"],["Plantaria.net","Translator"],["ArchMC","Administrator (Staff Manager)"]
+  ],
+  Discord: [
+    ["Ramen House","Moderator"],["Project Z","Server Manager"],["Social Club","Moderator"],
+    ["Endstone Community","Head Owner"],["Vibe City","Moderator"],["CORRUPT","Co-Owner"]
+  ],
+  Websites: [
+    ["ebio.gg","Translator"],["capes.me","Translator"],["inject.bio","Head Staff"],["lethal.wtf","Manager"]
+  ]
+};
+const all = Object.entries(data).flatMap(([c,items]) => items.map(([n,r,d]) => ({c,n,r,d})));
+const tabs = document.getElementById('tabs'), list = document.getElementById('list');
+const esc = s => s.replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+
+function render(f){
+  const rows = f === 'All' ? all : all.filter(x => x.c === f);
+  list.innerHTML = rows.map((x,i) =>
+    `<li style="animation-delay:${Math.min(i,12)*25}ms"><span class="n">${esc(x.n)}${f==='All'?` <span class="cat">${x.c}</span>`:''}</span><span class="r">Former ${esc(x.r)}</span>${x.d?`<span class="d">${esc(x.d)}</span>`:''}</li>`
+  ).join('');
+  tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
+}
+['All',...Object.keys(data)].forEach(f => {
+  const b = document.createElement('button');
+  b.dataset.f = f;
+  b.innerHTML = `${f}<span>${f==='All'?all.length:data[f].length}</span>`;
+  b.onclick = () => render(f);
+  tabs.appendChild(b);
+});
+render('All');
+const dc = document.getElementById('discord');
+const copyDc = () => {
+  const done = () => { dc.textContent = 'Copied: @v7lt'; setTimeout(() => dc.textContent = 'Discord: @v7lt', 1600); };
+  try { navigator.clipboard.writeText('v7lt').then(done, () => {}); } catch (e) {}
+};
+dc.addEventListener('click', copyDc);
+dc.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); copyDc(); } });
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
